@@ -20,7 +20,10 @@ Or download from https://amanjosan.netlify.app/software/oct_feature_mapper/
 
 -------------------------------------------------------------------------------------------------------------------
 
-v2.99 - 14/12/2026 - - updated with improved MAIA file upload enabled at the start. Can upload single patient TGZ files or all patient TGZ backup file which will open a patient visit search folder. Also improved AI deep learning segmentation.. still not great in hard cases but better than random forest.
+v2.991 - 14/12/2026 - Updated with improved MAIA file upload enabled at the start. Can upload single patient TGZ files or all patient TGZ backup file which will open a patient visit search folder. 
+                    - Improved AI deep learning segmentation.. still not great in hard cases but better than random forest. 
+                    - improved MAIA search function
+                    - We acknowledge the authors of [EyeSeg (Morelle et al., 2023)](https://doi.org/10.1038/s41598-023-35230-4) and the [OCT-SAM project’s pretrained nnU-Net retinal-layer model]                                                  (https://github.com/computational-cell-analytics/oct-sam), whose work underpins this app’s deep-learning segmentation.
 
 v2.6 - 02/11/2026 - added significant functionality by adding coregistration of microperimetry (3D hill of vision) and BAF images to OCT enface and bscan images 
 
