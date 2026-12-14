@@ -20,6 +20,8 @@ Or download from https://amanjosan.netlify.app/software/oct_feature_mapper/
 
 -------------------------------------------------------------------------------------------------------------------
 
+v2.99 - 14/12/2026 - - updated with improved MAIA file upload enabled at the start. Can upload single patient TGZ files or all patient TGZ backup file which will open a patient visit search folder. Also improved AI deep learning segmentation.. still not great in hard cases but better than random forest.
+
 v2.6 - 02/11/2026 - added significant functionality by adding coregistration of microperimetry (3D hill of vision) and BAF images to OCT enface and bscan images 
 
 v2.3 - 14/07/2026 - added several new editing buttons in GUI
