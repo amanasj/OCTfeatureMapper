@@ -20,6 +20,9 @@ Or download from https://amanjosan.netlify.app/software/oct_feature_mapper/
 
 -------------------------------------------------------------------------------------------------------------------
 
+v2.992 - 18/12/2026 - added bscan image save button
+                    - added OCT and MP heatmap time course comparison GUI (experimental)
+  
 v2.991 - 14/12/2026 - Updated with improved MAIA file upload enabled at the start. Can upload single patient TGZ files or all patient TGZ backup file which will open a patient visit search folder. 
                     - Improved AI deep learning segmentation.. still not great in hard cases but better than random forest. 
                     - improved MAIA search function
